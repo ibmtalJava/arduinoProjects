@@ -11,6 +11,7 @@ void loop() {
   if(anahtar.pullDown){
     isik.setType("timeOn",10000);
     
+    
   }
  
  isik.check();
